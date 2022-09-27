@@ -1,7 +1,7 @@
 - REQUEST 
 ` POST `
 - ENDPOINT
-` events/droidconke-2022-797/feedback/sessions/android-architecture-1584106972 `
+`{{baseUrl}}events/droidconke-2022-797/feedback/sessions/android-architecture-1584106972 `
 - REQUEST BODY
 ``` 
 {
