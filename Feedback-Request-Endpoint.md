@@ -5,6 +5,14 @@
 - REQUEST BODY
 ``` 
 {
+  "feedback": "awesome",
+  "rating": 2
+}
+```
+- RESPONSE PAYLOAD
+
+``` 
+{
   "message": "The given data was invalid.",
   "errors": {
     "feedback": [
