@@ -1,7 +1,10 @@
 - REQUEST 
-`GET` 
+  - `GET` 
 - ENDPOINT
-`organizers?per_page=15`
+  - `/organizers`
+- QUERY PARAMS
+   - `per_page` requires `Int`
+   - `page` requires `Int`
 - PAYLOAD
 ```
 {
